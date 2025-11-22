@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raqeeb Shah - Medical Billing & RCM Specialist</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Base & Dark Theme */
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif;}
+body {background:#121212; color:#f0f0f0; scroll-behavior:smooth;}
+a {color:#00bfff; text-decoration:none;}
+section {padding:100px 50px;}
+h1,h2,h3{margin-bottom:20px;}
+
+/* Navbar */
+nav {position:fixed; width:100%; top:0; left:0; background:#1e1e1e; padding:15px 50px; display:flex; justify-content:space-between; box-shadow:0 4px 10px rgba(0,0,0,0.5); z-index:999;}
+.nav-links a {margin-left:20px; font-weight:bold; transition:0.3s;}
+.nav-links a:hover {color:#00bfff;}
+
+/* Hero */
+.hero {height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background:linear-gradient(135deg, #1a1a1a, #333); color:#00bfff;}
+.hero h1 {font-size:3rem; animation:fadeInDown 1s ease forwards;}
+.hero p {font-size:1.2rem; margin-top:15px; animation:fadeInUp 1s ease forwards;}
+.hero button {margin-top:30px; padding:12px 30px; border:none; background:#00bfff; color:#121212; font-weight:bold; border-radius:25px; cursor:pointer; transition:0.3s;}
+.hero button:hover {background:#0077aa; color:#fff;}
+
+/* Animations */
+@keyframes fadeInDown {0% {opacity:0; transform:translateY(-50px);} 100% {opacity:1; transform:translateY(0);}}
+@keyframes fadeInUp {0% {opacity:0; transform:translateY(50px);} 100% {opacity:1; transform:translateY(0);}}
+@keyframes fadeInLeft {0% {opacity:0; transform:translateX(-50px);} 100% {opacity:1; transform:translateX(0);}}
+@keyframes fillBar {0% {width:0;} 100% {width:100%;}}
+
+/* About */
+.about {display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:50px;}
+.about img {width:250px; border-radius:50%; animation:fadeInLeft 1s ease;}
+.about .text {max-width:600px; animation:fadeInLeft 1.5s ease;}
+.about .text p {line-height:1.6; margin-top:15px;}
+
+/* Experience & Skills */
+.cards {display:flex; flex-wrap:wrap; gap:30px; justify-content:center;}
+.card {background:#1e1e1e; padding:20px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.5); transition:0.3s;}
+.card:hover {transform:translateY(-10px);}
+.skills {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.skill {background:#1e1e1e; padding:20px; border-radius:15px; width:200px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.5);}
+.skill-bar {height:10px; background:#00bfff; border-radius:10px; margin-top:10px; animation:fillBar 2s forwards;}
+
+/* Services */
+.services {display:flex; flex-wrap:wrap; gap:30px; justify-content:center;}
+.service {background:#1e1e1e; padding:30px; border-radius:15px; text-align:center; box-shadow:0 4px 15px rgba(0,0,0,0.5); transition:0.3s;}
+.service:hover {transform:translateY(-10px);}
+
+/* Contact */
+.contact form {max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px;}
+.contact input, .contact textarea {padding:12px; border-radius:10px; border:1px solid #333; background:#121212; color:#f0f0f0;}
+.contact button {padding:12px; border:none; background:#00bfff; color:#121212; font-weight:bold; border-radius:25px; cursor:pointer; transition:0.3s;}
+.contact button:hover {background:#0077aa; color:#fff;}
+
+/* Footer */
+footer {text-align:center; padding:30px; background:#1e1e1e; color:#f0f0f0;}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">Raqeeb Shah</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Raqeeb Shah</h1>
+  <p>HIPAA Certified | Medical Billing & RCM Specialist</p>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+  <img src="images/profile.png" alt="Raqeeb Shah">
+  <div class="text">
+    <h2>About Me</h2>
+    <p>I’m an experienced Medical Biller working with US-based healthcare clients, delivering end-to-end Revenue Cycle Management (RCM) solutions. Skilled in Home Health, Part A & B Billing, Denial Management, and practice optimization. Proficient with AdvanceMD, WellSky, Axxess, ECW, and Office Ally.</p>
+  </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Prime Doc Billing LLC</h3>
+      <p>Home Health Agency Billing Specialist (Oct 2025 - Present)</p>
+      <p>Managing claims, payment posting, denial resolution, and client communication for smooth billing operations.</p>
+    </div>
+    <div class="card">
+      <h3>Preferred MB</h3>
+      <p>Senior Accounts Receivable Executive (Jun 2024 - Oct 2025)</p>
+      <p>Optimized A/R process, handled denial analysis, and led a team for efficient RCM operations.</p>
+    </div>
+    <div class="card">
+      <h3>Cyclonex Solutions LLC</h3>
+      <p>Accounts Receivable Specialist (Jan 2023 - May 2024)</p>
+      <p>Insurance follow-ups, claim resolution, and account reconciliation for home health clients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">
+      <h3>Medical Billing</h3>
+      <div class="skill-bar" style="width:95%"></div>
+    </div>
+    <div class="skill">
+      <h3>Revenue Cycle Management</h3>
+      <div class="skill-bar" style="width:90%"></div>
+    </div>
+    <div class="skill">
+      <h3>Home Health Billing</h3>
+      <div class="skill-bar" style="width:95%"></div>
+    </div>
+    <div class="skill">
+      <h3>Denial Management</h3>
+      <div class="skill-bar" style="width:90%"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="service">Home Health Billing</div>
+    <div class="service">Part A & B Billing</div>
+    <div class="service">Denial Management</div>
+    <div class="service">Revenue Cycle Management</div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" onclick="alert('Message sent!'); return false;">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Connect with me: <a href="mailto:raqeebshahlkl@gmail.com">raqeebshahlkl@gmail.com</a> | <a href="https://www.linkedin.com/in/raqeebshah" target="_blank">LinkedIn</a></p>
+  <p>&copy; 2025 Raqeeb Shah</p>
+</footer>
+
+</body>
+</html>
